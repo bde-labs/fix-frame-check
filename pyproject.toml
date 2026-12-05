@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fix-frame-check"
+version = "0.1.0"
+description = "Check FIX tag=value log framing, BodyLength, CheckSum, and data fields."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["fix", "framing", "checksum", "bodylength", "logs", "cli", "lint"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+fix-frame-check = "fix_frame_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/fix-frame-check"
+Repository = "https://github.com/bde-labs/fix-frame-check"
+Issues = "https://github.com/bde-labs/fix-frame-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["fix_frame_check*"]
